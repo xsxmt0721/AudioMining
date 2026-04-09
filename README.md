@@ -162,7 +162,7 @@ python -m pipeline.process
 
 在本次实验数据集上，UMAP 降维散点图和 HDBSCAN 聚类结果如下图所示，其中 A 组是仅采用 Embedding 向量全局特征进行降采样的结果，B 组是对全部 Embedding 向量池化后降采样的结果：
 
-<img src="E:\学习\研究生课\数据挖掘及应用\数据\umap_hdbscan_overview.png" width="1000" alt="UMAP+HDBSCAN 总览">
+<img src="./docs/umap_hdbscan_overview.png" width="1000" alt="UMAP+HDBSCAN 总览">
 
 ### 聚类效果分析（来自 AI）
 
