@@ -1,0 +1,30 @@
+# 核心深度学习框架 (针对 A100 优化，建议 Python 3.9+)
+torch
+torchvision
+torchaudio
+
+# 聚类和数据降维处理
+umap-learn
+hdbscan
+
+# 基础数学与数据处理
+numpy
+pandas
+scipy
+
+# 音频预处理 (核心工具)
+librosa
+mutagen
+
+# Transformer 与 模型管理
+transformers
+datasets
+accelerate
+modelscope
+
+# 训练辅助与监控
+dotenv
+tqdm
+scikit-learn
+matplotlib
+tensorboard
